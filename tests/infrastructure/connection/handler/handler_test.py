@@ -4,7 +4,7 @@
 Module
     handler_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -37,10 +37,10 @@ from scaraemu.infrastructure.scaralang.protocol.codec.factory import BinaryFrame
 from scaraemu.infrastructure.scaralang.protocol.response.factory import BinaryResponseDecoderAdapterFactory
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -83,7 +83,7 @@ class _MockLogListener:
 
     def get_version(self) -> str:
         '''Returns version.'''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockQueueStreamer:
@@ -101,7 +101,7 @@ class _MockQueueStreamer:
 
     def get_version(self) -> str:
         '''Returns version.'''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockKinematics:
@@ -159,7 +159,7 @@ class TestResponseHandler(TestCase):
 
         handler = ResponseHandler(dependencies=bundle)
         self.assertIsInstance(handler, IResponseHandler)
-        self.assertEqual(handler.get_version(), '1.0.2')
+        self.assertEqual(handler.get_version(), '1.0.3')
 
     def test_on_bytes_status_and_ack(self) -> None:
         '''

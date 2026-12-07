@@ -4,7 +4,7 @@
 Module
     itarget_motion_dispatcher_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -28,10 +28,10 @@ from scaraemu.infrastructure.gui.canvas.target.target_motion_dispatcher import T
 from scaraemu.infrastructure.gui.canvas.target.itarget_motion_dispatcher import ITargetMotionDispatcher
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -57,7 +57,7 @@ class _ValidMotionDispatcher:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _InvalidMotionDispatcher:
@@ -78,7 +78,7 @@ class _InvalidMotionDispatcher:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestITargetMotionDispatcher(TestCase):

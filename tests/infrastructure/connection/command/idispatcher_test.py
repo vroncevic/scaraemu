@@ -4,7 +4,7 @@
 Module
     idispatcher_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -28,10 +28,10 @@ from scaralang.core.model.protocol.message import MessageId
 from scaraemu.infrastructure.connection.command.idispatcher import ICommandDispatcher
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -67,7 +67,7 @@ class _ConformingCommandDispatcher:
             :return: Semantic version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _NonConformingClass:
@@ -85,7 +85,7 @@ class _NonConformingClass:
             :return: Semantic version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestICommandDispatcher(TestCase):
@@ -105,7 +105,7 @@ class TestICommandDispatcher(TestCase):
         '''
         dispatcher = _ConformingCommandDispatcher()
         self.assertIsInstance(dispatcher, ICommandDispatcher)
-        self.assertEqual(dispatcher.get_version(), '1.0.2')
+        self.assertEqual(dispatcher.get_version(), '1.0.3')
 
     def test_non_conforming_instance(self) -> None:
         '''

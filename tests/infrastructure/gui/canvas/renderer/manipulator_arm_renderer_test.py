@@ -4,7 +4,7 @@
 Module
     manipulator_arm_renderer_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -64,7 +64,7 @@ class _MockTransformer:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestManipulatorArmRenderer(TestCase):
@@ -112,7 +112,7 @@ class TestManipulatorArmRenderer(TestCase):
 
             :exceptions: None.
         '''
-        self.assertEqual(ManipulatorArmRenderer.get_version(), '1.0.2')
+        self.assertEqual(ManipulatorArmRenderer.get_version(), '1.0.3')
 
 
 if __name__ == '__main__':

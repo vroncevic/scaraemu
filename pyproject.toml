@@ -1,3 +1,59 @@
 [build-system]
-requires = ['setuptools', 'wheel']
-build-backend = 'setuptools.build_meta'
+requires = ["setuptools>=77.0.0", "packaging>=24.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scaraemu"
+version = "1.0.3"
+description = "SCARA Robot 4-DOF Emulator, 2D/3D Kinematic Visualizer and Hardware Bridge."
+readme = { file = "README.md", content-type = "text/markdown" }
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [
+    { name = "Vladimir Roncevic", email = "elektron.ronca@gmail.com" }
+]
+keywords = [
+    "scara",
+    "emulator",
+    "visualizer",
+    "kinematics",
+    "robotics",
+    "serial-bridge",
+    "simulation",
+]
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+dependencies = [
+    "ats-utilities",
+    "pyserial",
+    "scaralang",
+    "scaracom",
+]
+
+[project.urls]
+Homepage = "https://github.com/vroncevic/scaraemu"
+Repository = "https://github.com/vroncevic/scaraemu"
+
+[dependency-groups]
+dev = [
+    "build",
+    "coverage",
+    "pylint",
+]
+docs = [
+    "sphinx",
+]
+
+[tool.setuptools.packages.find]
+include = ["scaraemu*"]
+exclude = ["tests*"]
+
+[tool.setuptools.package-data]
+scaraemu = ["**/*"]
+
+[tool.setuptools.exclude-package-data]
+scaraemu = ["*.editorconfig", "**/*.editorconfig", "*.pyc", "**/*.pyc", "*.pyo", "**/*.pyo"]
