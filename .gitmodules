@@ -1,0 +1,8 @@
+[submodule "gates"]
+	path = gates
+	url = git@github.com:vroncevic/quality-gates-py.git
+	branch = main
+[submodule "coverage"]
+	path = coverage
+	url = git@github.com:vroncevic/ats_coverage.git
+	branch = main
