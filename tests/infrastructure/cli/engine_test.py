@@ -4,7 +4,7 @@
 Module
     engine_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -26,6 +26,7 @@ from unittest.mock import MagicMock
 
 from ats_utilities.exceptions.ats_value_error import ATSValueError
 from ats_utilities.option.imanager import IOptionManager
+from ats_utilities.option.strategy.iparser_strategy import IParserStrategy
 
 from scaraemu.infrastructure.cli.engine import CLI
 from scaraemu.infrastructure.cli.setup.bundle import CLIBundle
@@ -55,6 +56,7 @@ class TestCLI(TestCase):
             :exceptions: None.
         '''
         parser = MagicMock(spec=IOptionManager)
+        parser.strategy = MagicMock(spec=IParserStrategy)
         bundle = CLIBundle(parser=parser, commands=[])
         cli = CLI(bundle=bundle)
         self.assertTrue(cli.is_initialized())
@@ -66,6 +68,7 @@ class TestCLI(TestCase):
             :exceptions: None.
         '''
         parser = MagicMock(spec=IOptionManager)
+        parser.strategy = MagicMock(spec=IParserStrategy)
         bundle = CLIBundle(parser=parser, commands=[])
         cli = CLI(bundle=bundle)
         self.assertIn('CLI', str(cli))
@@ -82,7 +85,8 @@ class TestCLI(TestCase):
         mock_exec.execute.return_value = {'returncode': 0, 'stdout': 'ok', 'stderr': ''}
 
         parser = MagicMock(spec=IOptionManager)
-        parser.parse_command.return_value = ('test_cmd', {'foo': 'bar'})
+        parser.strategy = MagicMock(spec=IParserStrategy)
+        parser.strategy.parse_command.return_value = ('test_cmd', {'foo': 'bar'})
 
         pair = CommandBundle(definition=mock_def, executor=mock_exec)
         bundle = CLIBundle(parser=parser, commands=[pair])
@@ -99,7 +103,8 @@ class TestCLI(TestCase):
             :exceptions: None.
         '''
         parser = MagicMock(spec=IOptionManager)
-        parser.parse_command.return_value = ('unknown', {})
+        parser.strategy = MagicMock(spec=IParserStrategy)
+        parser.strategy.parse_command.return_value = ('unknown', {})
         bundle = CLIBundle(parser=parser, commands=[])
         cli = CLI(bundle=bundle)
 
@@ -114,7 +119,8 @@ class TestCLI(TestCase):
             :exceptions: None.
         '''
         parser = MagicMock(spec=IOptionManager)
-        parser.parse_command.side_effect = ATSValueError('Invalid arg')
+        parser.strategy = MagicMock(spec=IParserStrategy)
+        parser.strategy.parse_command.side_effect = ATSValueError('Invalid arg')
         bundle = CLIBundle(parser=parser, commands=[])
         cli = CLI(bundle=bundle)
 

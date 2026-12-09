@@ -4,7 +4,7 @@
 Module
     iview_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -54,7 +54,7 @@ class _DummyTelemetryView:
             :return: Version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _InvalidTelemetryView:
@@ -82,7 +82,7 @@ class _InvalidTelemetryView:
             :return: Version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestITelemetryView(TestCase):

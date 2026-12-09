@@ -4,7 +4,7 @@
 Module
     scheduler_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -28,10 +28,10 @@ from scaraemu.infrastructure.gui.ticker.scheduler.ischeduler import ITickerSched
 from scaraemu.infrastructure.gui.ticker.scheduler.scheduler import TkinterIntervalScheduler
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -71,7 +71,7 @@ class _MockListener:
             :return: Version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestTkinterIntervalScheduler(TestCase):
@@ -136,7 +136,7 @@ class TestTkinterIntervalScheduler(TestCase):
         '''
         mock_root = MagicMock()
         scheduler = TkinterIntervalScheduler(root=mock_root)
-        self.assertEqual(scheduler.get_version(), '1.0.2')
+        self.assertEqual(scheduler.get_version(), '1.0.3')
 
 
 if __name__ == '__main__':

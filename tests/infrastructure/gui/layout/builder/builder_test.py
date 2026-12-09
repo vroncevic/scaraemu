@@ -4,7 +4,7 @@
 Module
     builder_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -44,10 +44,10 @@ from scaraemu.infrastructure.scaralang.kinematics.linkage.iadapter import ILinka
 from scaraemu.infrastructure.scaralang.reach.iadapter import IWorkspaceReachAdapter
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -81,7 +81,7 @@ class _MockSerialBarDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 
@@ -111,7 +111,7 @@ class _MockQueueActionDelegate:
             :return: Version string.
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockCanvasTargetClickListener:
@@ -144,7 +144,7 @@ class _MockCanvasTargetClickListener:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockJogDelegate:
@@ -179,7 +179,7 @@ class _MockJogDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockMachineConfigurationDelegate:
@@ -207,7 +207,7 @@ class _MockMachineConfigurationDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockMachineSafetyDelegate:
@@ -235,7 +235,7 @@ class _MockMachineSafetyDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockTrajectoryPresetDelegate:
@@ -258,7 +258,7 @@ class _MockTrajectoryPresetDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class _MockScriptLoaderDelegate:
@@ -281,7 +281,7 @@ class _MockScriptLoaderDelegate:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestLayoutBuilder(TestCase):
@@ -343,7 +343,7 @@ class TestLayoutBuilder(TestCase):
             boundary_service=MagicMock(spec=IWorkspaceBoundaryService),
         )
         builder = LayoutBuilder(dependencies=deps)
-        self.assertEqual(builder.get_version(), '1.0.2')
+        self.assertEqual(builder.get_version(), '1.0.3')
         builder.set_connected_state(True)
         builder.set_server_state(True, 8888)
         builder.append_log('Pre-build log', 'info')

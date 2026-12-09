@@ -4,7 +4,7 @@
 Module
     irepository_test.py
 Copyright
-    Copyright (C) 2026 Vladimir Roncevic <elektron.ronca@gmail.com>
+    Copyright (C) 2027 Vladimir Roncevic <elektron.ronca@gmail.com>
     scaraemu is free software: you can redistribute it and/or modify it
     under the terms of the GNU General Public License as published by the
     Free Software Foundation, either version 3 of the License, or
@@ -27,10 +27,10 @@ from scaraemu.infrastructure.preferences.server.irepository import IServerPrefer
 from scaraemu.infrastructure.preferences.server.preference import ServerPreference
 
 __author__ = 'Vladimir Roncevic'
-__copyright__ = '(C) 2026, https://vroncevic.github.io/scaraemu'
+__copyright__ = '(C) 2027, https://vroncevic.github.io/scaraemu'
 __credits__ = ['Vladimir Roncevic', 'Python Software Foundation']
 __license__ = 'https://github.com/vroncevic/scaraemu/blob/dev/LICENSE'
-__version__ = '1.0.2'
+__version__ = '1.0.3'
 __maintainer__ = 'Vladimir Roncevic'
 __email__ = 'elektron.ronca@gmail.com'
 __status__ = 'Updated'
@@ -81,7 +81,7 @@ class DummyServerPreferencesRepository:
 
             :exceptions: None.
         '''
-        return '1.0.2'
+        return '1.0.3'
 
 
 class TestIServerPreferenceRepository(TestCase):
@@ -105,7 +105,7 @@ class TestIServerPreferenceRepository(TestCase):
         self.assertTrue(dummy.has_preference())
         self.assertEqual(dummy.load_preference().host, '127.0.0.1')
         self.assertTrue(dummy.save_preference('127.0.0.1', 8888))
-        self.assertEqual(dummy.get_version(), '1.0.2')
+        self.assertEqual(dummy.get_version(), '1.0.3')
 
 
 if __name__ == '__main__':
